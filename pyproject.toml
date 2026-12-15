@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dsh-memory"
+version = "0.1.0"
+description = "Decoupled local cross-session memory for coding agents (SQLite FTS5, zero runtime dependencies)."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Lewis" }]
+keywords = ["deepseek-harness", "dsh", "agent-memory", "fts5", "coding-agent", "local-first"]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+dsh-memory = "dsh_memory.cli:main"
+
+[project.urls]
+Repository = "https://github.com/lewisliu620/dsh-memory-cli"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

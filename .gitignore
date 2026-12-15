@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local database & runtime state
+*.db
+*.db-wal
+*.db-shm
+.local/
+tmp/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp

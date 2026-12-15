@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1039" height="584" font-family="DejaVu Sans Mono, Noto Sans Mono, monospace">
+<rect width="1039" height="584" fill="#0f172a"/>
+<rect width="1039" height="38" fill="#1e293b"/>
+<circle cx="18" cy="19.0" r="6" fill="#FF6B6B"/>
+<circle cx="38" cy="19.0" r="6" fill="#fbbf24"/>
+<circle cx="58" cy="19.0" r="6" fill="#7ED321"/>
+<text x="1015" y="24.0" fill="#94a3b8" font-size="12" text-anchor="end">dsh-memory — local demo</text>
+<text x="24" y="54" fill="#4A90E2" font-size="14"># dsh-memory v0.1.0 — real CLI output against a temporary database</text>
+<text x="24" y="76" fill="#4A90E2" font-size="14"># adapter note: DSH integration is not yet verified on a real DSH runtime</text>
+<text x="24" y="98" fill="#7ED321" font-size="14" font-weight="bold">$ python3 import examples/sessions</text>
+<text x="24" y="120" fill="#cbd5e1" font-size="14">imported 9 | duplicates 0 | skipped empty 0 | files 2</text>
+<text x="24" y="142" fill="#cbd5e1" font-size="14"></text>
+<text x="24" y="164" fill="#7ED321" font-size="14" font-weight="bold">$ python3 search kitchenware</text>
+<text x="24" y="186" fill="#cbd5e1" font-size="14">- [shopee-thai-store] (2026-11-28 · user) We decided to keep the Thai shop category kitchenware only.</text>
+<text x="24" y="208" fill="#cbd5e1" font-size="14"></text>
+<text x="24" y="230" fill="#7ED321" font-size="14" font-weight="bold">$ python3 context "pricing rule" --max-tokens 120</text>
+<text x="24" y="252" fill="#cbd5e1" font-size="14"># Recalled memory for: pricing rule</text>
+<text x="24" y="274" fill="#cbd5e1" font-size="14">- [shopee-thai-store] (2026-12-02 · user) Pricing rule: compare against the three cheapest competitors before listing.</text>
+<text x="24" y="296" fill="#cbd5e1" font-size="14">_Estimated ~29 tokens (heuristic estimate)._</text>
+<text x="24" y="318" fill="#cbd5e1" font-size="14"></text>
+<text x="24" y="340" fill="#7ED321" font-size="14" font-weight="bold">$ python3 remember "Manual note: prefer zero-dependency stdlib tools" --project demo</text>
+<text x="24" y="362" fill="#cbd5e1" font-size="14">remembered.</text>
+<text x="24" y="384" fill="#cbd5e1" font-size="14"></text>
+<text x="24" y="406" fill="#7ED321" font-size="14" font-weight="bold">$ python3 stats</text>
+<text x="24" y="428" fill="#cbd5e1" font-size="14">memories: 10</text>
+<text x="24" y="450" fill="#cbd5e1" font-size="14">range: 2026-11-28T09:15:00+00:00 -&gt; 2026-12-15T03:11:16+00:00</text>
+<text x="24" y="472" fill="#cbd5e1" font-size="14">  shopee-thai-store: 5</text>
+<text x="24" y="494" fill="#cbd5e1" font-size="14">  content-workflow: 4</text>
+<text x="24" y="516" fill="#cbd5e1" font-size="14">  demo: 1</text>
+<text x="24" y="538" fill="#cbd5e1" font-size="14"></text>
+<text x="24" y="560" fill="#94a3b8" font-size="14"># temporary database removed after the run; nothing persisted in the repo</text>
+</svg>

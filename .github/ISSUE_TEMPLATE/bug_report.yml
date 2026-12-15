@@ -1,0 +1,57 @@
+name: Bug report
+description: Report a reproducible problem with dsh-memory
+labels: ["bug"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Note:** the dsh-memory core is host-agnostic. The DSH (DeepSeek
+        Harness) adapter is read-only and **not yet verified** against a real
+        DSH runtime. If your issue concerns that adapter, state that clearly.
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: A clear description of the problem.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: The exact commands or input files, with the temporary database path if relevant.
+      placeholder: |
+        1. PYTHONPATH=src python3 -m dsh_memory import examples/sessions
+        2. python3 -m dsh_memory search ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+
+  - type: input
+    id: version
+    attributes:
+      label: dsh-memory version / commit
+      placeholder: e.g. v0.1.0 or commit SHA
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Python version, OS, SQLite version.
+      placeholder: |
+        Python 3.12.x
+        OS: ...
+        SQLite: ...
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant output / logs
+      render: shell

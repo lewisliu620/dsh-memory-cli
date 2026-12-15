@@ -1,0 +1,9 @@
+{
+  "session": {"id": "sess-beta", "project": "content-workflow"},
+  "messages": [
+    {"role": "user", "content": "The newsletter draft must not include WeChat IDs or prices.", "timestamp": "2026-12-05T10:00:00Z", "session_id": "sess-beta"},
+    {"role": "assistant", "content": "Agreed: the body stays referral-free; CTA uses comment-section hooks only.", "timestamp": "2026-12-05T10:02:00Z", "session_id": "sess-beta"},
+    {"role": "user", "content": "Reused existing cover assets instead of generating new images for the kids-story account.", "timestamp": "2026-12-06T19:30:00Z", "session_id": "sess-beta"},
+    {"role": "note", "content": "Voiceover uses the Lewis sample at 280-300 words per minute, no broadcast tone.", "timestamp": "2026-12-08T08:40:00Z", "session_id": "sess-beta", "project": "content-workflow"}
+  ]
+}

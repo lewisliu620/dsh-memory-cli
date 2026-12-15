@@ -1,0 +1,48 @@
+name: Feature request
+description: Propose an improvement to dsh-memory
+labels: ["enhancement"]
+
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or motivation
+      description: What are you trying to do that does not work well today?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: What do you expect dsh-memory to do?
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Area
+      options:
+        - Core store / recall
+        - CLI
+        - Importer / formats
+        - DSH adapter (unverified)
+        - MCP / HTTP wrapper
+        - Documentation
+        - Other
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: Constraints check
+      options:
+        - label: This request keeps the core free of mandatory runtime dependencies.
+        - label: Any host-specific behavior is isolated from the core.
